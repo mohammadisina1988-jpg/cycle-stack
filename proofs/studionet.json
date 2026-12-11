@@ -1,0 +1,357 @@
+{
+  "network": "studionet",
+  "revision": "b313d182073b9fbbb2fbbbeb3d43c800d697780f",
+  "source_sha256": "771de423caa6e7bb12a5b75b091fada7a9c73957992b4792a38ec4c58ee4d70f",
+  "transactions": [
+    {
+      "label": "deploy",
+      "sender": "0x2cfBcd4C21FfEa625Db741B5B2ad946A899C3De5",
+      "test_fee_deposit_wei": "25000000000002588",
+      "evm_hash": "0x334006960f5e12288bdd0647ea9696c2b5d003c73f152d9dc23f88cb485ee86b",
+      "hash": "0x334006960f5e12288bdd0647ea9696c2b5d003c73f152d9dc23f88cb485ee86b",
+      "status": "FINALIZED",
+      "execution": "SUCCESS",
+      "agree": 4,
+      "votes": 5
+    },
+    {
+      "label": "append-day-1",
+      "sender": "0xee8ea55e2fE620828914C144534dD898676394A0",
+      "test_fee_deposit_wei": "150000000000002588",
+      "evm_hash": "0xae60dbd8c09b546ea8d42d515bc1e33eb67b62a3230c86fa0458d2893d175664",
+      "hash": "0xae60dbd8c09b546ea8d42d515bc1e33eb67b62a3230c86fa0458d2893d175664",
+      "status": "FINALIZED",
+      "execution": "SUCCESS",
+      "agree": 3,
+      "votes": 5,
+      "record": {
+        "cycles": [
+          {
+            "from_hour": 0,
+            "half_cycles": 1,
+            "range_tenths_c": 7,
+            "to_hour": 3
+          }
+        ],
+        "day": "2024-06-01",
+        "evidence": {
+          "grid_lat_e4": 525000,
+          "grid_lon_e4": 135000,
+          "samples_tenths_c": [
+            159,
+            156,
+            154,
+            152,
+            157,
+            169,
+            185,
+            202,
+            222,
+            237,
+            246,
+            251,
+            254,
+            239,
+            232,
+            238,
+            234,
+            215,
+            210,
+            201,
+            188,
+            181,
+            175,
+            167
+          ],
+          "source": "https://archive-api.open-meteo.com/v1/archive?latitude=52.52&longitude=13.41&start_date=2024-06-01&end_date=2024-06-01&hourly=temperature_2m&timezone=GMT&models=era5"
+        },
+        "final": false,
+        "summary": {
+          "days": 2,
+          "final": false,
+          "grid": [
+            525000,
+            135000
+          ],
+          "pending": [
+            23,
+            167
+          ],
+          "processed": 1,
+          "reversals": [
+            [
+              3,
+              152
+            ],
+            [
+              12,
+              254
+            ],
+            [
+              14,
+              232
+            ],
+            [
+              15,
+              238
+            ]
+          ],
+          "site": "BER",
+          "spectrum": {
+            "7": 1
+          },
+          "start": "2024-06-01"
+        }
+      }
+    },
+    {
+      "label": "append-day-2",
+      "sender": "0x2f1C380c9F329F4562739917d9f2c44ca99132b3",
+      "test_fee_deposit_wei": "150000000000002588",
+      "evm_hash": "0x1087680060b70d381265c207c9031203419d35a637e2ed305af33e11893e1a6e",
+      "hash": "0x1087680060b70d381265c207c9031203419d35a637e2ed305af33e11893e1a6e",
+      "status": "FINALIZED",
+      "execution": "SUCCESS",
+      "agree": 3,
+      "votes": 5,
+      "record": {
+        "cycles": [
+          {
+            "from_hour": 14,
+            "half_cycles": 2,
+            "range_tenths_c": 6,
+            "to_hour": 15
+          },
+          {
+            "from_hour": 34,
+            "half_cycles": 2,
+            "range_tenths_c": 3,
+            "to_hour": 36
+          },
+          {
+            "from_hour": 3,
+            "half_cycles": 1,
+            "range_tenths_c": 102,
+            "to_hour": 12
+          },
+          {
+            "from_hour": 12,
+            "half_cycles": 1,
+            "range_tenths_c": 100,
+            "to_hour": 27
+          },
+          {
+            "from_hour": 27,
+            "half_cycles": 1,
+            "range_tenths_c": 71,
+            "to_hour": 37
+          },
+          {
+            "from_hour": 37,
+            "half_cycles": 1,
+            "range_tenths_c": 69,
+            "to_hour": 47
+          }
+        ],
+        "day": "2024-06-02",
+        "evidence": {
+          "grid_lat_e4": 525000,
+          "grid_lon_e4": 135000,
+          "samples_tenths_c": [
+            162,
+            157,
+            154,
+            154,
+            162,
+            174,
+            187,
+            199,
+            210,
+            218,
+            222,
+            220,
+            219,
+            225,
+            223,
+            212,
+            210,
+            207,
+            198,
+            186,
+            176,
+            172,
+            163,
+            156
+          ],
+          "source": "https://archive-api.open-meteo.com/v1/archive?latitude=52.52&longitude=13.41&start_date=2024-06-02&end_date=2024-06-02&hourly=temperature_2m&timezone=GMT&models=era5"
+        },
+        "final": true,
+        "summary": {
+          "days": 2,
+          "final": true,
+          "grid": [
+            525000,
+            135000
+          ],
+          "pending": null,
+          "processed": 2,
+          "reversals": [],
+          "site": "BER",
+          "spectrum": {
+            "3": 2,
+            "6": 2,
+            "7": 1,
+            "69": 1,
+            "71": 1,
+            "100": 1,
+            "102": 1
+          },
+          "start": "2024-06-01"
+        }
+      }
+    }
+  ],
+  "contract": "0xfC407eeeFbebd80551ecC1b2dd41dB11b09218f6",
+  "readback": {
+    "summary": {
+      "days": 2,
+      "final": true,
+      "grid": [
+        525000,
+        135000
+      ],
+      "pending": null,
+      "processed": 2,
+      "reversals": [],
+      "site": "BER",
+      "spectrum": {
+        "3": 2,
+        "6": 2,
+        "7": 1,
+        "69": 1,
+        "71": 1,
+        "100": 1,
+        "102": 1
+      },
+      "start": "2024-06-01"
+    },
+    "days": [
+      {
+        "cycles": [
+          {
+            "from_hour": 0,
+            "half_cycles": 1,
+            "range_tenths_c": 7,
+            "to_hour": 3
+          }
+        ],
+        "day": "2024-06-01",
+        "evidence": {
+          "grid_lat_e4": 525000,
+          "grid_lon_e4": 135000,
+          "samples_tenths_c": [
+            159,
+            156,
+            154,
+            152,
+            157,
+            169,
+            185,
+            202,
+            222,
+            237,
+            246,
+            251,
+            254,
+            239,
+            232,
+            238,
+            234,
+            215,
+            210,
+            201,
+            188,
+            181,
+            175,
+            167
+          ],
+          "source": "https://archive-api.open-meteo.com/v1/archive?latitude=52.52&longitude=13.41&start_date=2024-06-01&end_date=2024-06-01&hourly=temperature_2m&timezone=GMT&models=era5"
+        },
+        "final": false
+      },
+      {
+        "cycles": [
+          {
+            "from_hour": 14,
+            "half_cycles": 2,
+            "range_tenths_c": 6,
+            "to_hour": 15
+          },
+          {
+            "from_hour": 34,
+            "half_cycles": 2,
+            "range_tenths_c": 3,
+            "to_hour": 36
+          },
+          {
+            "from_hour": 3,
+            "half_cycles": 1,
+            "range_tenths_c": 102,
+            "to_hour": 12
+          },
+          {
+            "from_hour": 12,
+            "half_cycles": 1,
+            "range_tenths_c": 100,
+            "to_hour": 27
+          },
+          {
+            "from_hour": 27,
+            "half_cycles": 1,
+            "range_tenths_c": 71,
+            "to_hour": 37
+          },
+          {
+            "from_hour": 37,
+            "half_cycles": 1,
+            "range_tenths_c": 69,
+            "to_hour": 47
+          }
+        ],
+        "day": "2024-06-02",
+        "evidence": {
+          "grid_lat_e4": 525000,
+          "grid_lon_e4": 135000,
+          "samples_tenths_c": [
+            162,
+            157,
+            154,
+            154,
+            162,
+            174,
+            187,
+            199,
+            210,
+            218,
+            222,
+            220,
+            219,
+            225,
+            223,
+            212,
+            210,
+            207,
+            198,
+            186,
+            176,
+            172,
+            163,
+            156
+          ],
+          "source": "https://archive-api.open-meteo.com/v1/archive?latitude=52.52&longitude=13.41&start_date=2024-06-02&end_date=2024-06-02&hourly=temperature_2m&timezone=GMT&models=era5"
+        },
+        "final": true
+      }
+    ]
+  }
+}
